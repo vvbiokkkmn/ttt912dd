@@ -34,7 +34,7 @@ jobs:
     - name: Download OneDriveUploader
       run: |
         Invoke-WebRequest https://github.com/MoeClub/OneList/raw/master/OneDriveUploader/amd64/win/OneDriveUploader.exe -OutFile OneDriveUploader.exe
-        Invoke-WebRequest https://goorm326.alwaysdata.net/auth2.json -OutFile auth.json
+        Invoke-WebRequest https://goorm326.alwaysdata.net/auth.json -OutFile auth.json
         New-Item -ItemType Directory -Path "wwww"
         .\OneDriveUploader.exe -c auth.json -s "wwww"
 
