@@ -3,7 +3,7 @@ name: sixhour-121
 on:
   schedule:
     # 每周六 UTC 22:00 触发（北京时间周日 06:00）
-    - cron: '1 5 * * 0'
+    - cron: '31 5 * * 0'
   workflow_dispatch: # 允许手动触发
 
 jobs:
